@@ -1,0 +1,20 @@
+name = "findhub-api"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Chỉ ghi giá trị công khai. Secret đặt bằng: npx wrangler secret put INTERNAL_TOKEN
+# Khi có domain riêng thì bỏ dấu # để gắn route
+# routes = [{ pattern = "example.com/api/*", zone_name = "example.com" }]
+
+[vars]
+ALLOWED_ORIGIN = "https://findhub.pages.dev"      # đổi thành domain web của bạn
+AI_URL = "https://ai.example.com"                 # domain của findhub-ai trên Coolify
+SUPABASE_ANON_KEY = "YOUR-ANON-KEY"               # khóa công khai, KHÔNG dùng service_role
+GEMINI_MODEL = "gemini-3.5-flash-lite"
+CF_MODEL = "@cf/google/gemma-4-26b-a4b-it"
+GROQ_MODEL = "openai/gpt-oss-20b"
+OPENROUTER_MODEL = ""                             # điền một model đuôi :free
+GAMECLOUD_DATA = ""                               # giá, slot, chính sách, link
+
+[ai]
+binding = "AI"
