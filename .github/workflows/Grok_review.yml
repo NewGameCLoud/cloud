@@ -8,5 +8,5 @@ jobs:
       - run: curl -fsSL https://x.ai/cli/unified/install.sh | bash
       - run: grok -p "Review this PR for bugs" --always-approve
         env:
-          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+          KEY_GROK: ${{ secrets.KEY_GROK }}
           GH_TOKEN: ${{ github.token }}
