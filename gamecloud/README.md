@@ -31,8 +31,5 @@ Sửa `[vars]` trong `wrangler.toml` trước khi deploy. Chạy local thì đ�
 
 ## Chưa có
 
-
-
-
 - Database Supabase (bảng, RLS): chờ file database
 - Giao diện web chưa gọi Worker, dữ liệu vẫn là mẫu và lưu ở localStorage
