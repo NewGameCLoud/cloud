@@ -28,7 +28,7 @@ Sửa `[vars]` trong `wrangler.toml` trước khi deploy. Chạy local thì đ�
 - Biến môi trường: xem `.env.example`. `INTERNAL_TOKEN` phải giống secret của Worker
   (tạo bằng `openssl rand -hex 32`)
 - Gắn domain HTTPS rồi điền vào `AI_URL` của Worker
-
+hghg
 ## Chưa có
 - Database Supabase (bảng, RLS): chờ file database
 - Giao diện web chưa gọi Worker, dữ liệu vẫn là mẫu và lưu ở localStorage
