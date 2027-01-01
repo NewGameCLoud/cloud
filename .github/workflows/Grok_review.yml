@@ -5,8 +5,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: curl -fsSL https://x.ai/cli/unified/install.sh | bash
-      - run: grok -p "Review this PR for bugs" --always-approve
+      - name: Install Grok CLI
+        run: curl -fsSL https://x.ai/cli/unified/install.sh | bash
+      - name: Review PR with Grok
         env:
-          KEY_GROK: ${{ secrets.KEY_GROK }}
-          GH_TOKEN: ${{ github.token }}
+          XAI_API_KEY: ${{ secrets.KEY_GROK }}
+        run: grok -p "Review this PR for bugs" --always-approve
