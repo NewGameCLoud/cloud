@@ -1,9 +1,0 @@
-# Chạy thử: tạo services/findhub-ai/.env từ .env.example rồi chạy
-#   docker compose -f infra/docker-compose.yml up --build
-services:
-  findhub-ai:
-    build: ../services/findhub-ai
-    env_file: ../services/findhub-ai/.env
-    ports:
-      - "127.0.0.1:8000:8000"
-    restart: unless-stopped
